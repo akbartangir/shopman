@@ -8,6 +8,7 @@ from shop_management.database import init_db
 from shop_management.routers.customers import create_customers_router
 from shop_management.routers.health import router as health_router
 from shop_management.routers.items import create_items_router
+from shop_management.routers.transactions import create_transactions_router
 
 
 def create_app(db_path: str) -> FastAPI:
@@ -24,4 +25,5 @@ def create_app(db_path: str) -> FastAPI:
     app.include_router(health_router)
     app.include_router(create_customers_router(db_path))
     app.include_router(create_items_router(db_path))
+    app.include_router(create_transactions_router(db_path))
     return app
