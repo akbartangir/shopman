@@ -88,7 +88,7 @@ def create_transaction(
     total_amount_cents: int,
 ) -> TransactionRecord:
     with closing(sqlite3.connect(db_path)) as connection:
-        connection.execute("PRAGMA foreign_keys = ON")
+        connection.execute("pragma foreign_keys = on")
         with connection:
             if customer_id is not None:
                 customer = connection.execute(
