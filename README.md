@@ -4,5 +4,6 @@
 
 A REST service for managing shop inventory and sales transactions.
 
-**Status:** In progress
+**Status:** Done
+
 **Stack:** Python, FastAPI, SQLite
