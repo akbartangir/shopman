@@ -52,7 +52,7 @@ def _to_transaction_read(record: TransactionRecord) -> TransactionRead:
         id=record.id,
         items=[
             SaleItemRead(
-                id=item.item_id,
+                item_id=item.item_id,
                 quantity=item.quantity,
                 sale_price=Decimal(item.sale_price_cents) / Decimal(100),
             )

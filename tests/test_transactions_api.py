@@ -36,7 +36,7 @@ def test_post_transaction_records_sale_and_reduces_stock(
     assert response.status_code == 201
     assert response.json() == {
         "id": 1,
-        "items": [{"id": "tea", "quantity": 2, "salePrice": 2.25}],
+        "items": [{"itemId": "tea", "quantity": 2, "salePrice": 2.25}],
         "totalAmount": 4.5,
         "customerId": None,
         "canceled": False,

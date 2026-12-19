@@ -44,7 +44,7 @@ def test_create_transaction_records_sale_and_decrements_stock(
 
     assert transaction.id > 0
     assert transaction.total_amount == Decimal("4.50")
-    assert transaction.items[0].id == "tea"
+    assert transaction.items[0].item_id == "tea"
     assert transaction.items[0].sale_price == Decimal("2.25")
     assert get_item(str(db_path), "tea") == ("tea", "Tea", 250, 3)
 

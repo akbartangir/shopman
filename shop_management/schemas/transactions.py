@@ -37,7 +37,10 @@ class TransactionCreate(BaseModel):
 class SaleItemRead(BaseModel):
     model_config = ConfigDict(populate_by_name=True)
 
-    id: str
+    item_id: str = Field(
+        validation_alias="itemId",
+        serialization_alias="itemId",
+    )
     quantity: int
     sale_price: Decimal = Field(
         validation_alias="salePrice",
