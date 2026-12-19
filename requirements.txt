@@ -1,7 +1,6 @@
 fastapi
 uvicorn[standard]
 pytest
-httpx
 pyright[nodejs]
 ruff
 
