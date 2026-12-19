@@ -4,6 +4,5 @@ pytest
 httpx
 pyright[nodejs]
 ruff
-email-validator
 
 

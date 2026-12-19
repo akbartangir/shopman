@@ -1,8 +1,7 @@
 from pathlib import Path
 
-from fastapi.testclient import TestClient
-
 from shop_management.api import create_app
+from tests.client import ASGITestClient as TestClient
 
 
 def test_health_returns_ok(tmp_path: Path) -> None:
