@@ -4,7 +4,10 @@ import uvicorn
 
 from shop_management.api import create_app
 
-db_path = os.environ.get("DATABASE_PATH", "shop.sqlite3")
+db_path = os.environ.get(
+    "DATABASE_PATH",
+    os.environ.get("DATABASE", "shop.sqlite3"),
+)
 app = create_app(db_path)
 
 if __name__ == "__main__":

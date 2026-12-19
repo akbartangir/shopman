@@ -1,8 +1,7 @@
 from pathlib import Path
 
-from fastapi.testclient import TestClient
-
 from shop_management.api import create_app
+from tests.client import ASGITestClient as TestClient
 
 
 def _client_with_item(tmp_path: Path, quantity: int = 5) -> TestClient:
